@@ -42,14 +42,15 @@ While building this project, I practiced:
 
 amazon-clone-html-css/
 │
-├── index.html
-├── style.css
+└── README.md
 ├── amazon_logo.png
-├── hero_image.jpg
 ├── box1_image.jpg
 ├── box2_image.jpg
 ├── ...
-└── README.md
+├── hero_image.jpg
+├── index.html
+├── style.css
+
 
 🎯 Learning Journey
 
